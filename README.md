@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.jpg" width="100%" alt="elmariodev: games made with AI, no AI slop">
+<img src="assets/banner.jpg" width="100%" alt="elmariodev: I test the newest AI by making real games with it">
 
-### Games made with AI. No AI slop.
+### I test the newest AI by making real games with it.
 
-Full stack developer and AI engineer. After hours I make games with AI and film it, in Spanish. Real, playable games, bugs included.
+Full stack developer and AI engineer, 7+ years. After hours I build games from scratch with the newest AI, in Unity, Unreal, Godot or Three.js, and film it in Spanish. Real, playable games, bugs included.
 
 <a href="https://www.youtube.com/@elmariodev"><img src="https://img.shields.io/badge/YOUTUBE-@elmariodev-ffb224?style=for-the-badge&logo=youtube&logoColor=edeae3&labelColor=15161b" alt="YouTube"></a>
 <a href="https://www.tiktok.com/@elmariodev"><img src="https://img.shields.io/badge/TIKTOK-@elmariodev-ffb224?style=for-the-badge&logo=tiktok&logoColor=edeae3&labelColor=15161b" alt="TikTok"></a>
@@ -19,7 +19,7 @@ Full stack developer and AI engineer. After hours I make games with AI and film 
 
 ```console
 $ elmariodev --now
-building   games with AI, in Unity, Unreal or Godot
+building   games with AI, in Unity, Unreal, Godot or Three.js
 filming    the builds for YouTube, in Spanish
 commits    2,100+ last year, most with an agent next to me
 ```
@@ -37,6 +37,6 @@ commits    2,100+ last year, most with an agent next to me
 [YouTube](https://www.youtube.com/@elmariodev) · [TikTok](https://www.tiktok.com/@elmariodev) · [Instagram](https://www.instagram.com/elmariodev) · [X](https://x.com/elmariodev) · [LinkedIn](https://www.linkedin.com/in/elmariodev)
 
 <img src="assets/avatar.jpg" width="40" alt=""><br>
-**Games made with AI, no AI slop**
+**Real games made with the newest AI**
 
 </div>
